@@ -39,3 +39,6 @@ I wrote [AI Is Changing Talent Acquisition. Leadership Still Decides.](https://w
 📍 Cumming, Georgia
 
 📧 [mahesh.k.apple@gmail.com](mailto:mahesh.k.apple@gmail.com)
+
+Office: [+1 678 503 5189](tel:+16785035189)
+
