@@ -1,10 +1,10 @@
 <p align="center"><img src="media-generation-create-a-simple-professional-m-0-39acf241-95b9-44fa-9080-71f3a80ba4fa.webp" alt="MK logo" width="150"></p>
 
-# Mahesh Karanam
+# Mahesh Karanam, PMP®
 
 ![Operations](https://img.shields.io/badge/Operations-Director-0b5cad?style=for-the-badge) ![Workforce](https://img.shields.io/badge/Workforce-Solutions-0f766e?style=for-the-badge) ![MSP](https://img.shields.io/badge/MSP-Partnerships-7c3aed?style=for-the-badge) ![Global](https://img.shields.io/badge/Global-Delivery-b45309?style=for-the-badge)
 
-I lead operations across workforce solutions, MSP partnerships and global delivery. My work sits where people, partners and process meet. I care about clear ownership, honest status and delivery that holds up when volume grows.
+As a PMP®-certified Operations Director, I lead operations across workforce solutions, MSP partnerships and global delivery. My work sits where people, partners and process meet. I care about clear ownership, honest status and delivery that holds up when volume grows.
 
 I am based in Cumming, Georgia. I write about leadership and AI on LinkedIn, and I build small tools here to make operations easier to see and run.
 
@@ -30,7 +30,7 @@ flowchart LR
 
 I wrote [AI Is Changing Talent Acquisition. Leadership Still Decides.](https://www.linkedin.com/in/maheshkaranam/) on LinkedIn. Technology can speed up work. Judgment still belongs to leaders.
 
-## Connect with me
+## Connect with me — Mahesh Karanam, PMP®
 
 🌐 [maheshkaranam.com](https://maheshkaranam.com)
 
